@@ -23,14 +23,14 @@ The policy (~400k training steps) solving episodes of the environment.
 
 | Solved episode (canonical) | Eval seed 2 | Eval seed 3 |
 |---|---|---|
-| <img src="videos/rect_dodge.mp4" width="320"> | <img src="videos/rect_seed2.mp4" width="320"> | <img src="videos/rect_seed3.mp4" width="320"> |
+| <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_dodge.mp4" width="320"> | <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed2.mp4" width="320"> | <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed3.mp4" width="320"> |
 
 <details>
 <summary>More evaluation runs (click to expand)</summary>
 
 | Eval seed 5 | Eval seed 7 | Eval seed 11 | Eval seed 13 |
 |---|---|---|---|
-| <img src="videos/rect_seed5.mp4" width="320"> | <img src="videos/rect_seed7.mp4" width="320"> | <img src="videos/rect_seed11.mp4" width="320"> | <img src="videos/rect_seed13.mp4" width="320"> |
+| <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed5.mp4" width="320"> | <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed7.mp4" width="320"> | <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed11.mp4" width="320"> | <img src="https://raw.githubusercontent.com/S1norin/IAEML-assignment/submissions/videos/rect_seed13.mp4" width="320"> |
 
 </details>
 
