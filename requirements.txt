@@ -1,0 +1,17 @@
+# IAEML Assignment 2 — robotaxi PPO (pinned to the local .venv that the code
+# was developed and smoke-tested against). Kaggle T4 has CUDA, so jax[cuda12].
+jax[cuda12]==0.12.1
+jaxlib==0.12.1
+chex==0.1.92
+optax==0.2.9
+equinox==0.13.8
+flax==0.12.12
+orbax-checkpoint==0.12.12
+tensorstore==0.1.87
+numpy==2.5.5
+scipy==1.18.1
+
+# evaluation / video recording
+pygame==2.6.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.1
